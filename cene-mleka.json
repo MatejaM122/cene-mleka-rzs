@@ -1,0 +1,14 @@
+{
+  "izvor": "RZS",
+  "publikacija": "Trendovi, II kvartal 2026, tabela 12.1",
+  "link": "https://publikacije.stat.gov.rs/G2026/Pdf/G20268003.pdf#page=57",
+  "jedinica": "RSD/L",
+  "cene": [
+    { "mesec": "2026-01", "cena": 49.70 },
+    { "mesec": "2026-02", "cena": 48.70 },
+    { "mesec": "2026-03", "cena": 48.80 },
+    { "mesec": "2026-04", "cena": 48.20 },
+    { "mesec": "2026-05", "cena": 47.60 },
+    { "mesec": "2026-06", "cena": 46.20 }
+  ]
+}
